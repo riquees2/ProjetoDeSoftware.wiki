@@ -2,7 +2,7 @@ TG0 - Definição de demanda de desenvolvimento
 
 **1. O problema ou oportunidade percebida;**
 
-Sendo um dos setores com maior queda de crescimento durante o período de lockdown, as viagens/turismo estão voltando a ser uma das principais atividades econômicas do mundo. Segundo o IBGE, o primeiro trimestre de 2022 apresenta uma expansão de mais de 42% das atividades turísticas em comparação ao mesmo período de 2021.
+Volta do crescimento das viagens/ do turismo.
 
 **2. A razão ou justificativa para esta demanda;**
 
