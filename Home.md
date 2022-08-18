@@ -2,7 +2,7 @@ TG0 - Definição de demanda de desenvolvimento
 
 **1. O problema ou oportunidade percebida;**
 
-Volta do crescimento das viagens/ do turismo.
+Volta do crescimento das viagens/do turismo.
 
 **2. A razão ou justificativa para esta demanda;**
 
